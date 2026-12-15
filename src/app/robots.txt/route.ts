@@ -8,6 +8,7 @@ const normalizedSiteUrl = siteUrl.endsWith('/') ? siteUrl.slice(0, -1) : siteUrl
 const robotsContent = `User-agent: *
 Allow: /
 Disallow: /sdr/manual-operacional
+Disallow: /api/sdr-manual
 
 Sitemap: ${normalizedSiteUrl}/sitemap.xml
 `;
