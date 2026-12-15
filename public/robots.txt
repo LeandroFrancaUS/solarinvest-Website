@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /sdr/manual-operacional
+Disallow: /api/sdr-manual
 
 Sitemap: https://solarinvest.info/sitemap.xml
